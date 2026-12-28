@@ -51,38 +51,11 @@ The project is built with Flutter for the frontend, PHP for the REST API, and My
 
 ## Project Architecture
 
-```
-┌──────────────────────────────────────┐
-│          Flutter App (frontend/)     │
-│  Web · Android · iOS · Windows       │
-│                                      │
-│  17 screens in lib/                  │
-│  HTTP + multipart via http package   │
-└───────────────┬──────────────────────┘
-                │  JSON REST API
-                │  multipart/form-data (image upload)
-                ▼
-┌──────────────────────────────────────┐
-│       PHP REST API (backend/)        │
-│  http://localhost/foodsave_api/      │
-│                                      │
-│  auth/        login, register        │
-│  products/    CRUD + image upload    │
-│  reservations/ booking management   │
-│  admin/       users, stats           │
-│  ai/          recipe generation      │
-│  categories/  product categories     │
-└───────────────┬──────────────────────┘
-                │  PDO (MySQL)
-                ▼
-┌──────────────────────────────────────┐
-│     MySQL Database (database/)       │
-│     foodsave_db                      │
-│                                      │
-│  users · products · categories       │
-│  reservations · reservation_details  │
-└──────────────────────────────────────┘
-```
+Flutter (frontend) communicates with a PHP REST API (backend) via JSON and multipart/form-data for image uploads. The API connects to a MySQL database using PDO.
+
+- **Frontend**: Flutter app with 17 screens, runs on Web, Android, iOS and Windows
+- **Backend**: PHP REST API at `http://localhost/foodsave_api/` — modules: auth, products, reservations, admin, ai, categories
+- **Database**: MySQL `foodsave_db` — tables: users, products, categories, reservations, reservation_details
 
 ---
 
