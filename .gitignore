@@ -1,0 +1,24 @@
+# ============================================================
+# FoodSave — Root .gitignore
+# ============================================================
+
+# OS files
+.DS_Store
+.DS_Store?
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.iml
+
+# Environment and secrets
+.env
+.env.*
+*.env
+
+# Temporary files
+*.tmp
+*.temp
+*.log

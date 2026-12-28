@@ -1,0 +1,28 @@
+# ============================================================
+# FoodSave — Backend (PHP) .gitignore
+# ============================================================
+
+# --- Database credentials (NEVER commit this file) ---
+# Copy config/db.example.php to config/db.php and fill in your values.
+config/db.php
+
+# --- User-uploaded images (generated content, not versioned) ---
+uploads/*
+!uploads/.gitkeep
+!uploads/.htaccess
+
+# --- Debug, test and admin-only scripts ---
+debug_state.php
+test_db.php
+test_login.php
+reset_passwords.php
+reset_passwords_setup.php
+seed_database.php
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
+
+# --- Editor ---
+.vscode/
+.idea/

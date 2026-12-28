@@ -1,0 +1,44 @@
+# ============================================================
+# FoodSave — Frontend (Flutter) .gitignore
+# ============================================================
+
+# Dart / Flutter generated files
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+.metadata
+
+# Build output
+/build/
+
+# Android generated files
+android/.gradle/
+android/build/
+android/local.properties
+android/app/debug/
+android/app/profile/
+android/app/release/
+
+# iOS generated files
+ios/Flutter/ephemeral/
+ios/Pods/
+ios/.symlinks/
+
+# macOS generated files
+macos/Flutter/ephemeral/
+
+# IntelliJ / Android Studio
+*.iml
+.idea/
+
+# Symbolication / obfuscation
+app.*.symbols
+app.*.map.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# pubspec.lock is intentionally kept — ensures reproducible builds
